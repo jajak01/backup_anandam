@@ -1,0 +1,9 @@
+# Force all .php files to go through index.php
+RewriteEngine On
+
+# If file exists, serve it
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Redirect everything else to index.php
+RewriteRule ^(.*)$ index.php [L,QSA]

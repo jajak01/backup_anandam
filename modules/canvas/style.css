@@ -1,0 +1,193 @@
+/* =========================
+   GLOBAL
+   ========================= */
+body {
+    background: #f5f6f8;
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+}
+
+/* =========================
+   CARD FORM
+   ========================= */
+.container {
+    max-width: 560px;
+}
+
+.card {
+    border: none;
+    border-radius: 14px;
+    background: #ffffff;
+}
+
+.card-body {
+    padding: 28px 26px;
+}
+
+.card h4 {
+    font-weight: 700;
+    color: #222;
+}
+
+/* =========================
+   FORM ELEMENT
+   ========================= */
+.form-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.form-control,
+.form-select {
+    height: 42px;
+    border-radius: 8px;
+    border: 1px solid #d6d6d6;
+    font-size: 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59,130,246,0.15);
+}
+
+textarea.form-control {
+    height: auto;
+    resize: vertical;
+}
+
+/* =========================
+   BUTTON
+   ========================= */
+.btn-primary {
+    background: #2563eb;
+    border: none;
+    height: 44px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.btn-primary:hover {
+    background: #1e4ed8;
+}
+
+/* =========================
+   SPACING
+   ========================= */
+.mb-3 {
+    margin-bottom: 18px !important;
+}
+
+/* =========================
+   SEARCHABLE DROPDOWN INSTANSI
+   ========================= */
+.instansi-dd {
+    position: relative;
+    width: 100%;
+}
+
+.instansi-dd .dd-selected {
+    height: 42px;
+    padding: 8px 12px;
+    border: 1px solid #d6d6d6;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.instansi-dd .dd-panel {
+    display: none;
+    position: absolute;
+    top: 105%;
+    width: 100%;
+    background: #fff;
+    border-radius: 10px;
+    border: 1px solid #d6d6d6;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    z-index: 999;
+}
+
+.instansi-dd .dd-panel.show {
+    display: block;
+}
+
+.instansi-dd .dd-search {
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    border-bottom: 1px solid #eee;
+    outline: none;
+    font-size: 14px;
+}
+
+.instansi-dd .dd-options {
+    max-height: 240px;
+    overflow-y: auto;
+}
+
+.instansi-dd .dd-item {
+    padding: 10px 12px;
+    cursor: pointer;
+}
+
+.instansi-dd .dd-item:hover {
+    background: #f0f7ff;
+}
+
+.sidebar .nav-item a {
+  text-decoration: none !important;
+}
+
+/* =========================
+   BLOK WILAYAH INSTANSI
+   ========================= */
+.wilayah-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.wilayah-item {
+    background: #f8fafc;
+    border: 1px solid #e1e7ef;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.wilayah-label {
+    font-size: 12px;
+    color: #666;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.wilayah-value {
+    font-size: 14px;
+    font-weight: 700;
+    color: #222;
+}
+
+/* =========================
+   MOBILE OPTIMIZATION
+   ========================= */
+@media (max-width: 576px) {
+    .container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .card-body {
+        padding: 22px 18px;
+    }
+
+    .wilayah-box {
+        grid-template-columns: 1fr;
+    }
+}

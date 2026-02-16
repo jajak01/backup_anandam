@@ -1,0 +1,436 @@
+/* ==========================================================
+   ===============  Z-INDEX MANAGEMENT  ======================
+========================================================== */
+
+/* BACKDROP PALING BAWAH */
+#panelBackdrop {
+    z-index: 8000 !important;
+    position: fixed;
+}
+
+/* PANEL FILTER UTAMA */
+#filterPanel {
+    z-index: 9000 !important;
+    position: fixed;
+}
+
+/* SEMUA SUB PANEL (kategori, processor, dll) */
+#kategoriPanel,
+#processorPanel,
+#ramPanel,
+#ssdPanel,
+#hddPanel,
+#vgaPanel,
+#layarPanel,
+#osPanel,
+#garansiPanel,
+#sertifikatPanel,
+#nomerekPanel,
+#namalengkapPanel,
+#spesifikasiPanel,
+#distriPanel {
+    z-index: 10000 !important;
+    position: fixed;
+}
+
+/* DETAIL PANEL PALING ATAS */
+.detail-panel {
+    z-index: 11000 !important;
+}
+
+#panelBackdrop {
+    z-index: 10000;
+}
+
+/* ==========================================================
+   ==================== FILTER PANEL =========================
+========================================================== */
+
+.filter-panel,
+#filterPanel {
+    position: fixed;
+    top: 0;
+    right: -350px;
+    width: 300px;
+    height: 100%;
+    background: #ffffff;
+    box-shadow: -3px 0 10px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    transition: right .25s ease;
+}
+
+.filter-panel.open,
+#filterPanel.open {
+    right: 0;
+}
+
+/* Inner content scroll */
+.filter-inner {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+    padding-bottom: 120px !important;
+}
+
+/* Filter items */
+.filter-item {
+    padding: 10px 6px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.filter-sublist {
+    display: none;
+    padding-left: 10px;
+    padding-top: 5px;
+    border-left: 2px solid #eee;
+    margin-bottom: 10px;
+}
+
+/* Options inside sublist */
+.filter-option {
+    padding: 6px 0;
+    font-size: 14px;
+    cursor: pointer;
+}
+.filter-option:hover { color: #007bff; }
+
+/* Search lists in sub panels */
+#kategoriList { position: relative; }
+
+/* ==========================================================
+   ====================== FILTER FOOTER ======================
+========================================================== */
+
+.filter-footer {
+    display: flex !important;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px 20px;
+    border-top: 1px solid #eee;
+}
+
+.filter-footer.two-buttons button,
+.filter-footer button {
+    width: 100%;
+    padding: 12px 0;
+    border-radius: 8px;
+    border: none !important;
+    background: none !important;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* CLEAR */
+.btn-clear,
+.filter-footer button:nth-child(2) {
+    color: #000 !important;
+}
+
+/* APPLY */
+.btn-apply,
+.filter-footer button:nth-child(1) {
+    color: #007bff !important;
+}
+
+.filter-footer button:hover {
+    background: #e7f1ff !important;
+}
+
+/* ==========================================================
+   ===================== STOCK CARD LIST =====================
+========================================================== */
+
+.stock-card {
+    background: #fff;
+    padding: 12px 16px;
+    border-bottom: 1px solid #efefef;
+    cursor: pointer;
+    transition: 0.12s ease;
+}
+.stock-card:hover { background: #f8f8f8; }
+
+.card-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.card-left { flex: 1; min-width: 0; }
+
+.stock-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.stock-sub {
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.item-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #222;
+    flex: 1;
+    padding-right: 10px;
+}
+
+.item-modal {
+    font-size: 13px;
+    font-weight: 700;
+    color: #000 !important;
+}
+
+.item-spec {
+    font-size: 12px;
+    color: #555;
+    margin-top: 3px;
+}
+
+/* ==========================================================
+   ====================== DETAIL PANEL ========================
+========================================================== */
+
+.detail-panel {
+    position: fixed;
+    top: 0;
+    right: -360px;
+    width: 320px;
+    height: 100vh;
+    background: #ffffff;
+    box-shadow: -4px 0 18px rgba(0,0,0,0.12);
+    padding: 22px;
+    transition: right .25s ease;
+    border-left: 1px solid #e6e6e6;
+    overflow-y: auto;
+    font-family: 'Inter','Segoe UI',sans-serif;
+}
+.detail-panel.open { right: 0; }
+
+#d_title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 4px;
+}
+
+#d_sub {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.section-label {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 12px 0 6px;
+}
+
+.detail-row { margin-bottom: 10px; }
+
+.detail-row .label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #555;
+}
+
+.detail-row .value {
+    font-size: 13px;
+    font-weight: 500;
+    color: #111;
+}
+
+#d_spesifikasi {
+    background: #f8f8f8;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+/* Hide desktop panel on mobile */
+@media (max-width: 991px) {
+    .detail-panel {
+        display: none !important;
+    }
+}
+
+/* ==========================================================
+   ===================== MOBILE DETAIL ========================
+========================================================== */
+
+.mobile-detail {
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+    background:white;
+    z-index:9999;
+    overflow-y:auto;
+    padding:20px;
+}
+
+@media (min-width: 992px) {
+    #mobileDetail { display:none !important; }
+}
+
+/* ==========================================================
+   ===================== TKDN TOGGLE ==========================
+========================================================== */
+
+.tkdn-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.toggle-switch {
+    width: 45px;
+    height: 22px;
+    background: #f40905;
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+    transition: 0.25s ease;
+    box-shadow: inset 0 0 4px rgba(0,0,0,0.18);
+}
+
+.toggle-switch.off { background: #0697e5; }
+
+.toggle-circle {
+    width: 18px;
+    height: 18px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: 0.25s ease;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.25);
+}
+
+.toggle-switch.off .toggle-circle { left: 25px; }
+
+.toggle-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* ==========================================================
+   ====================== BACKDROP ============================
+========================================================== */
+
+.panel-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.25);
+    display: none;
+}
+.panel-backdrop.show { display: block; }
+
+.kategori-title {
+    font-size: 15px;
+    font-weight: 800;
+    color: #1f3bb3; /* biru lebih tegas seperti stok */
+    background: #f0f4ff; /* background biru muda */
+    padding: 8px 12px;
+    margin-top: 16px;
+    border-left: 4px solid #1f3bb3;
+    border-radius: 4px;
+}
+
+/* ====================== */
+/*   MOBILE DETAIL STYLE   */
+/* ====================== */
+
+#mobileDetail {
+    font-family: 'Inter','Segoe UI',sans-serif;
+}
+
+/* JUDUL UTAMA */
+#m_title {
+    font-size: 18px;
+    font-weight: 800;
+    color: #222;
+    margin-bottom: 2px;
+}
+
+/* SUBTITLE */
+#m_sub {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 14px;
+    line-height: 1.4;
+}
+
+/* SECTION TITLE */
+.mobile-section-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #333;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+/* ROW LABEL */
+.mobile-row-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 2px;
+}
+
+/* ROW VALUE */
+.mobile-row-value {
+    font-size: 14px;
+    font-weight: 500;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+/* SPESIFIKASI BOX */
+#m_spesifikasi {
+    background: #f7f7f7;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #333;
+    line-height: 1.45;
+    margin-top: 6px;
+}
+
+.back-btn {
+    background: none;
+    border: none;
+    font-size: 14px;
+    color: #555;
+    padding: 6px 4px;
+    cursor: pointer;
+}
+.back-btn:hover {
+    color: #222;
+}

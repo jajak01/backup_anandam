@@ -1,0 +1,23 @@
+==== 2026-01-06 10:01:36 ====
+=== RUNNING ETL IN PARALLEL (LOCAL WINDOWS) ===
+[RUN] etl.py
+[RUN] etl_pricelist.py
+[RUN] etl_pricelist_lt2.py
+[RUN] etl_tkdn.py
+[ERROR] etl_tkdn.py
+[OK] etl.py
+[OK] etl_pricelist_lt2.py
+[ERROR] etl_pricelist.py
+
+=== ALL ETL FINISHED ===
+=== RUNNING FINAL SCRIPTS (SERIAL) ===
+[RUN] modal_final.py
+[OK] modal_final.py selesai.
+[RUN] rakit.py
+[OK] rakit.py selesai.
+[RUN] canvas.py
+[OK] canvas.py selesai.
+
+=== ALL DONE ===
+
+

@@ -1,0 +1,326 @@
+/* ============================
+   GLOBAL PAGE STYLE
+   ============================ */
+body {
+    background: #f7f7f7;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.full-white {
+    width: 100%;
+    background: #ffffff;
+    padding: 25px 0;
+}
+
+.page-inner,
+.card.mt-4,
+.panel-header,
+.page-header,
+.bg-primary,
+.bg-primary-gradient {
+    background: #f7f7f7 !important;
+    box-shadow: none !important;
+}
+
+.mt--5 { margin-top: 0 !important; }
+
+/* ============================
+   HEADER STYLE
+   ============================ */
+.header-box {
+    width: 100%;
+    max-width: 600px;
+    background: #ffffff;
+    padding: 18px 20px;
+    margin: 22px auto 10px auto;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    text-align: center;
+}
+
+.header-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+}
+
+.header-sub {
+    font-size: 13px;
+    color: #666;
+}
+
+/* ============================
+   CARD & FORM WRAPPER
+   ============================ */
+.page-inner > .card {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 25px 20px !important;
+    background: #ffffff !important;
+    border-radius: 10px !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06) !important;
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 100%;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: none !important;
+    margin: 0;
+    font-size: 14px;
+}
+
+.form-wrapper h3 {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+/* ============================
+   FORM ROW
+   ============================ */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 150px; /* 3 kolom saja */
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.qty-potongan-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+
+.form-row input,
+.form-row select {
+    padding: 10px 12px !important;
+    height: 40px !important;
+    font-size: 14px !important;
+}
+
+/* Header dummy */
+.form-header {
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.form-header .hdr {
+    padding: 8px 4px;
+    color: #333;
+}
+
+/* ============================
+   HARGA BOX
+   ============================ */
+.harga-box {
+    font-weight: 700;
+    font-size: 14px;
+    text-align: right;
+    background: #eef5ff;
+    border: 1px solid #cbdcff;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* ============================
+   CUSTOM DROPDOWN
+   ============================ */
+.custom-dd {
+    position: relative;
+    width: 100%;
+}
+
+.dd-selected {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: white;
+    cursor: pointer;
+}
+
+.dd-clear {
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    font-weight: bold;
+    color: #888;
+    cursor: pointer;
+    padding: 0;
+}
+
+.dd-clear:hover { color: #c00; }
+
+.dd-panel {
+    display: none;
+    position: absolute;
+    top: 105%;
+    width: 100%;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: visible;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 999;
+}
+
+.dd-panel.show { display: block; }
+
+.dd-search {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 2;
+}
+
+.dd-options {
+    max-height: 220px;
+    overflow-y: auto;
+}
+
+.dd-item {
+    padding: 10px;
+    cursor: pointer;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.dd-item:hover { background: #f0f7ff; }
+
+/* ============================
+   NAVBAR DROPDOWN FIX
+   ============================ */
+.navbar .dropdown-menu,
+.header .dropdown-menu,
+.navbar-nav .dropdown-menu {
+    z-index: 5000 !important;
+}
+
+/* ============================
+   FIX MOBILE NAVBAR OVERLAP
+   ============================ */
+@media (max-width: 992px) {
+    .header-box {
+        margin-top: 90px !important;
+        background: #ffffff !important;
+    }
+}
+
+/* ============================
+   MOBILE LAYOUT (MAIN)
+   ============================ */
+@media (max-width: 768px) {
+
+    /* Ubah row jadi kolom */
+    .form-row {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 10px !important;
+        padding: 12px !important;
+        margin-bottom: 12px !important;
+        background: #fafafa !important;
+        border-radius: 8px !important;
+        border: 1px solid #e3e3e3 !important;
+
+        grid-template-columns: unset !important;
+        width: 100% !important;
+    }
+
+    /* Qty + Potongan sejajar */
+    .form-row .qty-potongan-wrapper {
+        width: 100% !important;
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 10px !important;
+    }
+
+    /* Harga full width */
+    .harga-box {
+        width: 100% !important;
+    }
+}
+
+/* ============================
+   FINAL FIX — HILANGKAN BLOK PUTIH BAWAH NAVBAR
+   ============================ */
+
+@media (max-width: 992px) {
+
+    /* Header fixed tetapi jangan dorong konten */
+    .main-header,
+    .navbar-header,
+    .logo-header {
+        position: fixed !important;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 5000 !important;
+    }
+
+    /* HAPUS ruang kosong default */
+    body,
+    html,
+    .content,
+    .main-panel,
+    .page-inner,
+    .page-inner > * {
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+    }
+
+    /* Turunin konten supaya tidak ketutup header */
+    .page-inner {
+        padding-top: 65px !important;  /* tinggi navbar */
+    }
+
+    /* Card ikut turun */
+    .page-inner > .card {
+        margin-top: 0 !important;
+        padding-top: 15px !important;
+        background: #ffffff !important;
+    }
+
+    /* Headline biar ga ketutup */
+    .form-wrapper h3 {
+        margin-top: 10px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .qty-potongan-wrapper input {
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    .form-row input[type="text"],
+    .form-row input[type="number"] {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+}
+
+.sidebar a,
+.sidebar .nav-item a {
+    text-decoration: none !important;
+}
+
+.sidebar .nav-item.active a {
+    text-decoration: none !important;
+}
+

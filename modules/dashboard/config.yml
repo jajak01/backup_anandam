@@ -1,0 +1,7 @@
+tunnel: stok-tunnel
+credentials-file: C:\Users\Microsoft user\.cloudflared\244c2c1a-d0c4-424e-abd0-d8f46df55d1f.json
+
+ingress:
+  - hostname: stok.anandamcomputer.com
+    service: http://localhost:80
+  - service: http_status:404
